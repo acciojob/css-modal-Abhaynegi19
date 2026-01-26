@@ -1,1 +1,40 @@
-/*  your css code here. If applicable */
+body {
+  font-family: Arial, sans-serif;
+  padding: 40px;
+}
+
+/* Open button */
+#openModal {
+  padding: 10px 20px;
+  background: #007bff;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+}
+
+/* Modal overlay */
+.modal {
+  position: fixed;
+  inset: 0;
+  display: none;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+/* Show modal */
+.modal:target {
+  display: block;
+}
+
+/* Invisible full-screen close layer */
+.overlay-close {
+  position: absolute;
+  inset: 0;
+}
+
+/* Modal box */
+.modal-content {
+  position: relative;
+  background: white;
+  width: 400px;
+  margin: 100px auto;
+  border-radius
